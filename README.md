@@ -65,38 +65,56 @@ The project is organized into a series of coding tasks:
 ## Project Structure
 
 ```
-ETL_Project/
+FA25_B581_Final_Project_OpenEMR_Group_2/
+├── assets/
+│   └── images/                     # Project screenshots & visual assets
+│       ├── BPMN.png
+│       ├── etlimg.png
+│       ├── etlpipeline.png
+│       ├── insights1.png
+│       ├── insights2.png
+│       ├── aravind.jpeg
+│       ├── bhavitha.jpeg
+│       ├── lakshitha.jpeg
+│       └── sakshi.jpeg
+│
 ├── src/
-│   ├── task1.py                    # Task 1 – Parent Condition ETL
-│   ├── validation_1.py             # Validation for Task 1
+│   ├── task1.py                    # Task 1 – Extract & Load Patient + Condition
+│   ├── validation_1.py             # Validation script for Task 1
 │   ├── task2.py                    # Task 2 – Child Condition ETL
-│   ├── validation_2.py             # Validation for Task 2
+│   ├── validation_2.py             # Validation script for Task 2
 │   ├── task3.py                    # Task 3 – Observation ETL
 │   ├── task4.py                    # Task 4 – Procedure ETL
-│   ├── task5.py                    # Task 5 – HL7 Message Generation
-│   ├── registration.py             # Token registration helper
-│   ├── refresh_token.py            # Refresh token utility
-│   ├── get_fhir_resource.py       
+│   ├── task5.py                    # Task 5 – HL7 ADT Message Generator
+│   ├── registration.py             # FHIR token registration
+│   ├── refresh_token.py            # Utility for refreshing expired tokens
+│   ├── get_fhir_resource.py        # GET request handler for FHIR APIs
 │   ├── __init__.py
 │   │
-│   └── data/
-│       ├── access_token.json       # OAuth token (ignored in .gitignore)
-│       ├── client_id.txt
+│   └── data/                       # Input & Output JSON/Text Data Files
+│       ├── client_id.txt           # OAuth credentials
 │       ├── client_secret.txt
-│       ├── patient.json            # Output from Task 1
-│       ├── condition.json          # Output from Task 1
-│       ├── task2_child.json        # Output from Task 2
-│       ├── observation_task3.json  # Template for Task 3
+│       ├── access_token.json       # Generated token (gitignored)
+│       ├── patient.json            # Task 1 output
+│       ├── condition.json          # Task 1 output
+│       ├── task2_child.json        # Task 2 output
+│       ├── observation_task3.json  # Task 3 output
 │       ├── observation_id.txt
-│       ├── procedure_task4.json    # Template for Task 4
-│       ├── procedure_id.txt        # Generated ID from Task 4
-│       ├── task5_adt_message.txt   # Output HL7 message from Task 5
-│       └── ...
+│       ├── procedure_task4.json    # Task 4 output
+│       ├── procedure_id.txt        # Task 4 generated ID
+│       └── task5_adt_message.txt   # HL7 Message result for Task 5
+│       
 │
-├── website/                        # Project website
-├── requirements.txt
-├── .gitignore                    
-└── README.md
+├── README.md                       # Project Documentation
+├── about.md                        # Project overview
+├── etl_pipeline.md                 # ETL workflow details
+├── insights.md                     # Observations & insights
+├── team_contributions.md           # Team member work split
+├── index.md                        # GitHub Pages website routing
+├── _config.yml                     # Jekyll configuration for website
+├── requirements.txt                # Python dependencies
+└── .gitignore
+
 
 ```
 
