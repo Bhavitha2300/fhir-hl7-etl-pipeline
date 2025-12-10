@@ -272,7 +272,7 @@ The project website explains:
 - **Standard library modules:** json, datetime, pathlib, pprint, etc.
 
 ### Sensitive files:
-- *`access_token.json` is local only and excluded via `.gitignore` for security. 
+- *`access_token.json`, `client_id.txt`, `client_secret.txt` are added locally only and excluded via `.gitignore` for security. 
 
 ---
 
