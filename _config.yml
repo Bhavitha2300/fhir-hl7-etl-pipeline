@@ -1,0 +1,47 @@
+# _config.yml for INFO-B581 Final Project 
+
+# --- Site settings ---
+title: INFO-B581 Final Project
+tagline: ETL Pipeline using OpenEMR FHIR, Hermes SNOMED, and Primary Care FHIR Server
+description: >-
+  A comprehensive ETL pipeline implementation that extracts clinical data from OpenEMR FHIR,
+  transforms it using SNOMED CT terminology, and loads it into a Primary Care FHIR server.
+
+# --- GitHub Pages settings ---
+# The 'url' is the root domain for your institutional GitHub Pages
+url: "https://pages.github.iu.edu"
+baseurl: "/asambha/FA25_B581_Final_Project_OpenEMR_Group_2"
+
+# --- Theme configuration ---
+# Use remote_theme for best compatibility (Cayman theme)
+remote_theme: pages-themes/cayman@v0.2.0
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+# Enable relative links
+relative_links:
+  enabled: true
+  collections: true
+
+# --- Navigation ---
+show_downloads: false
+
+# --- Files to Include ---
+include:
+  - README.md
+  - index.md
+  - etl_pipeline.md   
+  - insights.md
+  - team_contributions.md 
+  - about.md       
+
+# --- Files to Exclude ---
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/
+  - .sass-cache/
+  - .jekyll-cache/
+  - .github/
