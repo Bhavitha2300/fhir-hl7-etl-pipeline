@@ -242,7 +242,7 @@ The project website explains:
 - Screenshots and code snippets demonstrating each step and validation
 
 **Project Website:**  
-`https://<your-project-website-url-here>`
+`https://pages.github.iu.edu/asambha/FA25_B581_Final_Project_OpenEMR_Group_2/`
 
 ---
 
@@ -268,5 +268,5 @@ This repository contains:
 - This `README.md`
 
 **Repository URL :**  
-`https://github.com/<your-username>/<your-repo-name>`
+`https://github.iu.edu/asambha/FA25_B581_Final_Project_OpenEMR_Group_2`
 
