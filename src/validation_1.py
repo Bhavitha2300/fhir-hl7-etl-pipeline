@@ -64,3 +64,5 @@ if __name__ == '__main__':
 
     # 2. Validate the Condition
     validate_resource("condition", "Condition", MY_CONDITION_PROFILE)
+
+    print("\n Validation Completed ")
