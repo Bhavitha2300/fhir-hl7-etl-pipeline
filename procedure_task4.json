@@ -1,0 +1,52 @@
+{
+  "resourceType": "Procedure",
+  "status": "completed",
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "1260193009",
+        "display": "Removal of accretion from teeth using dental scaler (procedure)"
+      }
+    ],
+    "text": "Removal of accretion from teeth using dental scaler"
+  },
+  "subject": {
+    "reference": "Patient/23"
+  },
+  "performedDateTime": "2024-03-15",
+  "performer": [
+    {
+      "actor": {
+        "reference": "Practitioner/8",
+        "display": "Dr. Smith"
+      },
+      "function": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "106289002",
+            "display": "Dentist"
+          }
+        ]
+      }
+    }
+  ],
+  "followUp": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "183617005",
+          "display": "Follow-up encounter"
+        }
+      ],
+      "text": "Review oral hygiene and re-evaluate gingival health in 4 to 6 weeks; schedule routine periodontal maintenance/recall visit in 6 months, or sooner if pain, bleeding, or swelling occurs"
+    }
+  ],
+  "note": [
+    {
+      "text": "Patient presented with moderate plaque and calculus buildup on lower anterior teeth. Dental scaling performed to remove accretions. Patient tolerated procedure well. Advised patient on proper oral hygiene techniques including regular brushing and flossing. Recommend 6-month follow-up for routine cleaning."
+    }
+  ]
+}
