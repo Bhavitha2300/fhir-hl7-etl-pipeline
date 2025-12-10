@@ -13,7 +13,7 @@ title: Insights
       <a href="index.html">Home</a> | 
       <a href="etl_pipeline.html">ETL Pipeline</a> | 
       <a href="insights.html" class="active" style="color: #ffffff !important; text-shadow: 0 0 10px #4db8ff; text-decoration: none;">Insights</a> | 
-      <a href="team_contrib.html">Team Contributions</a> | 
+      <a href="team_contributions.html">Team Contributions</a> | 
       <a href="about.html">About / Presentation</a>
     </nav>
 
